@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSM MADRASA POOKKAYIL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>HSM MADRASA POOKKAYIL</h2>
+        
+        <div class="canvas-container">
+            <canvas id="posterCanvas" width="1447" height="2048"></canvas>
+        </div>
+
+        <div class="controls">
+            <label for="imageUpload" class="custom-upload">Choose Photo</label>
+            <input type="file" id="imageUpload" accept="image/*">
+            
+            <input type="text" id="userNameInput" placeholder="Enter Your Name Here" class="name-input">
+
+            <button id="downloadBtn" disabled>Download Poster</button>
+        </div>
+    </div>
+
+    <div id="cropModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Select and Crop the image</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="img-container">
+                    <img id="imageToCrop" src="" alt="Upload Image">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="cancelCropBtn" class="btn-secondary">Cancel</button>
+                <button id="cropBtn" class="btn-primary">Crop</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
